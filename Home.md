@@ -1,1 +1,1 @@
-![](https://github.com/EvilJadeon/daily_planner/blob/main/public/daily_planner.png)
+![](https://github.com/EvilJadeon/daily_planner/blob/main/public/daily_planner_diagram.png)
